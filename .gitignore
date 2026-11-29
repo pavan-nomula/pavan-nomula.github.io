@@ -1,0 +1,10 @@
+# Ignore large unoptimized duplicate portrait (using optimized ~867 KB copy instead)
+pictures/pavan_latest_photho.png
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
