@@ -672,7 +672,7 @@
   }
 
   // ------------------------------------------------------------------------
-  // 7. Copy Email & Contact Form Demo Feedback
+  // 7. Copy Email & Contact Form (Email via Web3Forms + WhatsApp Choice)
   // ------------------------------------------------------------------------
   function initContactActions() {
     const copyBtn = document.getElementById("copyEmailBtn");
@@ -689,15 +689,121 @@
     }
 
     const form = document.getElementById("contactForm");
-    if (form) {
-      form.addEventListener("submit", (e) => {
-        e.preventDefault();
+    const submitBtn = document.getElementById("contactSubmitBtn");
+    const sendOptions = document.getElementById("sendOptions");
+    const cancelOptionsBtn = document.getElementById("cancelSendOptions");
+    const emailBtn = document.getElementById("sendViaEmailBtn");
+    const whatsappLink = document.getElementById("sendViaWhatsappLink");
+
+    if (!form) return;
+
+    function getFormPayload() {
+      const fd = new FormData(form);
+      return {
+        name: String(fd.get("name") || "").trim(),
+        email: String(fd.get("email") || "").trim(),
+        subject: String(fd.get("subject") || "").trim(),
+        message: String(fd.get("message") || "").trim(),
+        botcheck: Boolean(fd.get("botcheck"))
+      };
+    }
+
+    function updateWhatsappHref() {
+      if (!whatsappLink) return;
+      const { name, email, subject, message } = getFormPayload();
+      const phone = data.profile.whatsappNumber || "918179684997";
+      const text = `Hi Pavan,\nName: ${name}\nEmail: ${email}\nSubject: ${subject}\n\n${message}`;
+      whatsappLink.href = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+    }
+
+    function hideChooser() {
+      if (sendOptions) sendOptions.hidden = true;
+      if (submitBtn) submitBtn.hidden = false;
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      updateWhatsappHref();
+      if (submitBtn) submitBtn.hidden = true;
+      if (sendOptions) sendOptions.hidden = false;
+    });
+
+    form.addEventListener("input", () => {
+      if (sendOptions && !sendOptions.hidden) {
+        updateWhatsappHref();
+      }
+    });
+
+    if (cancelOptionsBtn) {
+      cancelOptionsBtn.addEventListener("click", hideChooser);
+    }
+
+    if (whatsappLink) {
+      whatsappLink.addEventListener("click", (e) => {
+        if (!form.checkValidity()) {
+          e.preventDefault();
+          form.reportValidity();
+          return;
+        }
+        updateWhatsappHref();
+        showToast("Opening WhatsApp with your message...");
+        setTimeout(() => {
+          form.reset();
+          hideChooser();
+        }, 200);
+      });
+    }
+
+    if (emailBtn) {
+      emailBtn.addEventListener("click", async () => {
         if (!form.checkValidity()) {
           form.reportValidity();
           return;
         }
-        form.reset();
-        showToast("Message prepared! Connect your backend or Formspree endpoint when ready.");
+        const payload = getFormPayload();
+        if (payload.botcheck) return;
+
+        const labelEl = emailBtn.querySelector("span");
+        const originalText = labelEl ? labelEl.textContent : "Send via Email";
+        emailBtn.disabled = true;
+        if (labelEl) labelEl.textContent = "Sending...";
+
+        try {
+          const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json"
+            },
+            body: JSON.stringify({
+              access_key: data.profile.web3formsKey,
+              subject: `[Portfolio] ${payload.subject}`,
+              from_name: payload.name,
+              name: payload.name,
+              email: payload.email,
+              replyto: payload.email,
+              message: payload.message
+            })
+          });
+
+          const result = await response.json();
+          if (response.ok && result.success) {
+            form.reset();
+            hideChooser();
+            showToast("Message sent directly to Pavan's Gmail!");
+          } else {
+            showToast(result.message || "Could not send email. Try WhatsApp or copy email.");
+          }
+        } catch {
+          showToast("Network error. Please try WhatsApp or copy email directly.");
+        } finally {
+          emailBtn.disabled = false;
+          if (labelEl) labelEl.textContent = originalText;
+        }
       });
     }
   }

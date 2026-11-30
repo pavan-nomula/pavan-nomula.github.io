@@ -19,6 +19,8 @@ window.PORTFOLIO_DATA = {
     portraitAlt: "Nomula Pavan Durga Sai Charan portrait",
     visualCaption: "Nomula Pavan • EEE '28",
     email: "nomulapavandurgasaicharan@gmail.com",
+    whatsappNumber: "918179684997",
+    web3formsKey: "df47de4e-7dfb-4ad1-8cf9-061efcaa8f81",
     year: "2026",
     heroStats: [
       { value: "1", label: "Published Indian Patent" },
