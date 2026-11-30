@@ -11,10 +11,10 @@ window.PORTFOLIO_DATA = {
     fullName: "Nomula Pavan Durga Sai Charan",
     title: "Engineering <span>intelligent EV</span> &amp; embedded systems.",
     subtitle:
-      "Electrical & Electronics Engineering undergraduate (2024–2028) focused on Power Electronics, MATLAB/Simulink modeling, EV powertrains, and Industrial IoT — backed by a published Indian Patent.",
+      "Electrical & Electronics Engineering undergraduate (2024–2028) focused on Power Electronics, Electrical Machines, Renewable Energy systems, MATLAB/Simulink modeling, and Industrial IoT — backed by a published Indian Patent.",
     availability: "EEE Undergrad (2024–2028) • Open to Internships & Projects",
     location: "Ganapavaram, Andhra Pradesh",
-    role: "EEE • EV Powertrain & Embedded IoT",
+    role: "EEE • EV, Machines, Renewables & IoT",
     portraitImage: "pictures/pavan_latest_photho (2).png",
     portraitAlt: "Nomula Pavan Durga Sai Charan portrait",
     visualCaption: "Nomula Pavan • EEE '28",
@@ -28,6 +28,8 @@ window.PORTFOLIO_DATA = {
 
   stackStrip: [
     "Power Electronics",
+    "Electrical Machines",
+    "Renewable Energy Systems",
     "MATLAB R2026a",
     "Simulink",
     "Simscape Electrical",
@@ -42,16 +44,17 @@ window.PORTFOLIO_DATA = {
   ],
 
   about: {
-    lead: "Nomula Pavan Durga Sai Charan — driven by Power Electronics & MATLAB simulation to build practical EV and IoT systems.",
-    body: "Pursuing B.Tech in EEE at Vishnu Institute of Technology (2024–2028), focused on MATLAB/Simulink modeling, Power Electronics converters, and EV powertrain systems. In the era of Agentic AI, I integrate agentic workflows with MATLAB and Python to improve simulation speed and prototyping efficiency without compromising core engineering rigor. Backed by a published Indian Patent (App. No. 202641119994), I am currently working on H-BAJA 2027 alongside 11+ technical challenges.",
+    lead: "Nomula Pavan Durga Sai Charan — driven by Power Electronics, Electrical Machines & MATLAB simulation for EV, Renewable Energy, and IoT systems.",
+    body: "Pursuing B.Tech in EEE at Vishnu Institute of Technology (2024–2028), with core interests spanning Power Electronics converters, Electrical Machines, EV powertrains, and Renewable Energy systems modeled in MATLAB/Simulink. In the era of Agentic AI, I integrate agentic workflows with MATLAB and Python to improve simulation speed and prototyping efficiency without compromising core engineering rigor. Backed by a published Indian Patent (App. No. 202641119994), I am currently working on H-BAJA 2027 alongside 11+ technical challenges.",
     skills: [
       {
-        group: "Core EEE & EV",
+        group: "Core EEE, EV & Energy",
         items: [
           "Power Electronics",
           "Electrical Machines",
           "Power Systems",
           "EV Powertrain & BMS",
+          "Renewable Energy Systems",
           "Control Systems"
         ]
       },
@@ -192,9 +195,9 @@ window.PORTFOLIO_DATA = {
   services: [
     {
       index: "01",
-      title: "EV Powertrain & Simulation",
+      title: "EV, Machines & Powertrain Simulation",
       description:
-        "System-level modeling of EV powertrains, Battery Management Systems (BMS), and converter topologies using MATLAB, Simulink, and Simscape Electrical."
+        "System-level modeling of EV powertrains, electric machines, Battery Management Systems (BMS), and energy storage workflows using MATLAB, Simulink, and Simscape Electrical."
     },
     {
       index: "02",
@@ -204,9 +207,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       index: "03",
-      title: "Power Electronics & CAD",
+      title: "Power Electronics, Renewables & CAD",
       description:
-        "Hands-on circuit analysis, rectifier/converter control, and simulation fundamentals using ANSYS Software and CATIA V5."
+        "Hands-on converter control, power systems & renewable energy integration fundamentals alongside structural/thermal simulation basics in ANSYS and CATIA V5."
     },
     {
       index: "04",
