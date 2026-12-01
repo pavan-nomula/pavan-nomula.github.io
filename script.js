@@ -493,10 +493,11 @@
     const selected = certs[certIdx];
     const pseudoProject = {
       id: `cert-${expIdx}`,
-      category: "INTERNSHIP CREDENTIAL",
+      category: exp.credentialType || "INTERNSHIP CREDENTIAL",
       year: selected.issued,
       title: exp.role,
       summary: `${exp.company} — ${exp.summary}`,
+      metrics: Array.isArray(exp.metrics) ? exp.metrics : undefined,
       gallery: certs.map((c) => ({
         label: c.label,
         src: encodeURI(c.src)

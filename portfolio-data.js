@@ -265,6 +265,30 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
+      period: "JUL 2026 — OCT 2026",
+      credentialType: "NPTEL ELITE CERTIFICATION",
+      role: "NPTEL Elite Certification — Introduction to Internet of Things",
+      company: "IIT Kharagpur • SWAYAM / MoE (12 Weeks • 4 Credits • 62% Elite)",
+      summary:
+        "Completed the 12-week proctored certification by IIT Kharagpur (MoE, Govt. of India) covering IoT architecture, sensors, communication protocols, and embedded connectivity — scoring 24.28/25 in online assignments and 62% consolidated (Elite) among 82,864 registered candidates.",
+      metrics: [
+        { value: "62%", label: "Consolidated (Elite)" },
+        { value: "24.28/25", label: "Online Assignments" },
+        { value: "37.5/75", label: "Proctored Exam" },
+        { value: "4 Credits", label: "12 Weeks • 82,864 Peers" }
+      ],
+      certificates: [
+        {
+          label: "NPTEL Elite • IIT Kharagpur",
+          title: "NPTEL Online Certification — Introduction to Internet of Things (Elite)",
+          issuer: "IIT Kharagpur (SWAYAM / MoE)",
+          certId: "NPTEL26CS161S372000160",
+          issued: "Jul–Oct 2026",
+          src: "pictures/Internships/pavan_nptel_certificate.jpg"
+        }
+      ]
+    },
+    {
       period: "2024 — 2028",
       role: "B.Tech in Electrical & Electronics Engineering",
       company: "Vishnu Institute of Technology • 7.81 / 10 CGPA (Current)",
