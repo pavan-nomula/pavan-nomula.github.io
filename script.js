@@ -154,7 +154,7 @@
                           </span>
                           <span class="cert-chip__info">
                             <span class="cert-chip__title">${escapeHtml(cert.label)}</span>
-                            <span class="cert-chip__meta">ID: ${escapeHtml(cert.certId)} • ${escapeHtml(cert.issued)}</span>
+                            <span class="cert-chip__meta">${escapeHtml(cert.certId ? `ID: ${cert.certId}` : cert.meta || "Verified")} • ${escapeHtml(cert.issued)}</span>
                           </span>
                           <span class="cert-chip__action" aria-hidden="true">View ↗</span>
                         </button>`
@@ -504,7 +504,7 @@
       })),
       initialGalleryIndex: certIdx,
       highlights: certs.map(
-        (c) => `${c.title} (${c.issuer}) — Certificate ID: ${c.certId} • Issued: ${c.issued}`
+        (c) => `${c.title} (${c.issuer})${c.certId ? ` — Certificate ID: ${c.certId}` : c.meta ? ` — ${c.meta}` : ""} • Issued: ${c.issued}`
       ),
       tags: [exp.period, ...certs.map((c) => c.label)],
       accent: "emerald",

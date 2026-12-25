@@ -223,6 +223,30 @@ window.PORTFOLIO_DATA = {
 
   experience: [
     {
+      period: "DEC 2026",
+      credentialType: "MATHWORKS CERTIFICATION",
+      role: "Power Electronics Simulation Onramp",
+      company: "MathWorks Training Services • 100% Completed",
+      summary:
+        "Completed 100% of the MathWorks self-paced Power Electronics Simulation Onramp (1 hr 20 min), focused on modeling switching power converters, PWM control, and Simscape Electrical simulation workflows.",
+      metrics: [
+        { value: "100%", label: "Course Completion" },
+        { value: "1h 20m", label: "Training Duration" },
+        { value: "Simscape", label: "Power Electronics" },
+        { value: "Dec 2026", label: "Issued 20 Dec 2026" }
+      ],
+      certificates: [
+        {
+          label: "MathWorks • Power Electronics",
+          title: "Course Completion Certificate — Power Electronics Simulation Onramp",
+          issuer: "MathWorks Training Services",
+          meta: "100% Completed (1h 20m)",
+          issued: "20 Dec 2026",
+          src: "pictures/Certificates/powerelectronics_certificate.jpg"
+        }
+      ]
+    },
+    {
       period: "SEP 2026 — OCT 2026",
       role: "Electric Vehicle Design & Simulation Intern",
       company: "EduSkills Academy • AICTE (8 Weeks • Grade O)",
