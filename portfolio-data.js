@@ -223,6 +223,13 @@ window.PORTFOLIO_DATA = {
 
   experience: [
     {
+      period: "2026 — PRESENT",
+      role: "BAJA Team Member — Powertrain & Braking",
+      company: "H-BAJA & mBAJA • Vishnu Institute of Technology",
+      summary:
+        "Actively working across both H-BAJA and mBAJA ATV teams in the Powertrain and Braking departments — supporting drivetrain & propulsion analysis, braking subsystem integration, track testing, and event operations."
+    },
+    {
       period: "DEC 2026",
       credentialType: "MATHWORKS CERTIFICATION",
       role: "Power Electronics Simulation Onramp",
