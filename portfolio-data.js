@@ -122,6 +122,43 @@ window.PORTFOLIO_DATA = {
       repoUrl: "#contact"
     },
     {
+      id: "hybrid-7level-chb-inverter",
+      title: "Hybrid 7-Level CHB Multilevel Inverter",
+      category: "Renewables & Power",
+      year: "2026",
+      image: "pictures/projects/MLI_MATLAB_CIRCUIT.jpg",
+      gallery: [
+        {
+          label: "3-Cell CHB Circuit",
+          src: "pictures/projects/MLI_MATLAB_CIRCUIT.jpg"
+        },
+        {
+          label: "7-Level Waveform",
+          src: "pictures/projects/MLI_MATLAB_GRAPH_clean.jpg"
+        }
+      ],
+      summary:
+        "Single-phase, 3-cell Cascaded H-Bridge (CHB) 7-level inverter modeled in MATLAB R2026a & Simscape Electrical with separate 24 V DC links (Solar PV, Wind & Battery cells) and PD-PWM switching — planned for ESP32 IoT energy-priority & net-metering automation.",
+      metrics: [
+        { value: "7 Levels", label: "±71.6 V Stepped AC" },
+        { value: "3 × 24 V", label: "Isolated CHB DC Links" },
+        { value: "PD-PWM", label: "10 Ω Load Response" },
+        { value: "Simscape", label: "MATLAB R2026a Model" }
+      ],
+      highlights: [
+        "Native Simscape Topology: Simulated a single-phase 3-cell Cascaded H-Bridge inverter using native Simscape Electrical blocks, with each H-bridge cell powered by a dedicated 24 V DC link.",
+        "PD-PWM 7-Level Output: Under Phase-Disposition PWM switching across a 10 Ω load, the inverter generated clean stepped levels at approximately −71.6 V, −47.7 V, −23.9 V, 0 V, +23.9 V, +47.7 V, and +71.6 V.",
+        "Planned IoT Automation Goal: Designed toward integrating Solar PV, Wind Turbine, and Battery Bank via an ESP32 web dashboard for source priority switching, battery coordination, net metering, and wind surplus dump-load braking."
+      ],
+      scopeLabel: "CURRENT SCOPE & ROADMAP",
+      scope:
+        "Current simulation baseline represents Solar, Wind, and Battery stages using fixed 24 V DC link sources (full dynamic renewable & battery models not yet integrated). ESP32 IoT web automation, priority switching, net metering, and wind dump-load braking are planned for upcoming phases.",
+      tags: ["MATLAB R2026a", "Simscape Electrical", "7-Level CHB", "PD-PWM", "Renewable Energy", "ESP32 (Planned)"],
+      accent: "emerald",
+      liveUrl: "#contact",
+      repoUrl: "#contact"
+    },
+    {
       id: "smart-attendance-power",
       title: "Track Smart — Smart Attendance System",
       category: "Embedded IoT",

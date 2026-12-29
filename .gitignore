@@ -1,5 +1,7 @@
 # Ignore large unoptimized duplicate portrait (using optimized ~867 KB copy instead)
 pictures/pavan_latest_photho.png
+# Ignore uncropped A4 PDF export (using cleanly cropped MLI_MATLAB_GRAPH_clean.jpg)
+pictures/projects/MLI_MATLAB_GRAPH_page-0001.jpg
 
 # OS & editor files
 .DS_Store
