@@ -10,7 +10,7 @@
   // 1. Hydrate DOM from PORTFOLIO_DATA (easy data editing in one place)
   // ------------------------------------------------------------------------
   function hydrateContent() {
-    const { profile, stackStrip, about, projects, services, experience, achievements, testimonial, socials } = data;
+    const { profile, stackStrip, about, projects, services, experience, certifications, achievements, testimonial, socials } = data;
 
     // Profile & Hero
     document.title = `${profile.fullName || profile.name} — EEE, EV Powertrain & Embedded IoT Portfolio`;
@@ -170,6 +170,44 @@
       timeline.querySelectorAll("[data-exp-idx]").forEach((btn) => {
         btn.addEventListener("click", () => {
           openCertificateModal(Number(btn.dataset.expIdx), Number(btn.dataset.certIdx));
+        });
+      });
+    }
+
+    // Certifications Grid
+    const certsGrid = document.getElementById("certificationsGrid");
+    if (certsGrid && Array.isArray(certifications)) {
+      certsGrid.innerHTML = certifications
+        .map(
+          (cert, idx) => `
+          <article class="cert-card card-surface reveal" data-cert-card-idx="${idx}" data-delay="${idx % 3}" data-spotlight tabindex="0">
+            <div class="cert-card__cover">
+              <span class="cert-card__period">${escapeHtml(cert.period)}</span>
+              <img class="cert-card__img" src="${escapeHtml(encodeURI(cert.image))}" alt="${escapeHtml(cert.title)}" loading="lazy" decoding="async" />
+              <div class="project-card__scrim" aria-hidden="true"></div>
+            </div>
+            <div class="cert-card__body">
+              <div class="cert-card__top">
+                <span class="achievement-card__badge">${escapeHtml(cert.badge)}</span>
+                <span class="cert-card__action" aria-hidden="true">View ↗</span>
+              </div>
+              <h3 class="cert-card__title">${escapeHtml(cert.title)}</h3>
+              <p class="cert-card__issuer">${escapeHtml(cert.issuer)}</p>
+              <p class="cert-card__meta">${escapeHtml(cert.meta)}</p>
+            </div>
+          </article>`
+        )
+        .join("");
+
+      certsGrid.querySelectorAll("[data-cert-card-idx]").forEach((card) => {
+        card.addEventListener("click", () => {
+          openCertificationCardModal(Number(card.dataset.certCardIdx));
+        });
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openCertificationCardModal(Number(card.dataset.certCardIdx));
+          }
         });
       });
     }
@@ -513,6 +551,31 @@
     };
 
     openModalWithData(pseudoProject);
+  }
+
+  function openCertificationCardModal(certIdx) {
+    const cert = Array.isArray(data.certifications) ? data.certifications[certIdx] : null;
+    if (!cert) return;
+
+    openModalWithData({
+      id: cert.id,
+      category: cert.credentialType || "VERIFIED CERTIFICATION",
+      year: cert.period,
+      title: cert.title,
+      summary: `${cert.issuer} — ${cert.summary}`,
+      metrics: Array.isArray(cert.metrics) ? cert.metrics : undefined,
+      gallery: [
+        {
+          label: cert.badge,
+          src: encodeURI(cert.image)
+        }
+      ],
+      highlights: cert.highlights || [cert.meta],
+      tags: cert.tags || [cert.period, cert.issuer],
+      accent: "emerald",
+      liveUrl: "#contact",
+      repoUrl: "#contact"
+    });
   }
 
   function openProjectModal(projectId) {

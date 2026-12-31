@@ -267,30 +267,6 @@ window.PORTFOLIO_DATA = {
         "Actively working across both H-BAJA and mBAJA ATV teams in the Powertrain and Braking departments — supporting drivetrain & propulsion analysis, braking subsystem integration, track testing, and event operations."
     },
     {
-      period: "DEC 2026",
-      credentialType: "MATHWORKS CERTIFICATION",
-      role: "Power Electronics Simulation Onramp",
-      company: "MathWorks Training Services • 100% Completed",
-      summary:
-        "Completed 100% of the MathWorks self-paced Power Electronics Simulation Onramp (1 hr 20 min), focused on modeling switching power converters, PWM control, and Simscape Electrical simulation workflows.",
-      metrics: [
-        { value: "100%", label: "Course Completion" },
-        { value: "1h 20m", label: "Training Duration" },
-        { value: "Simscape", label: "Power Electronics" },
-        { value: "Dec 2026", label: "Issued 20 Dec 2026" }
-      ],
-      certificates: [
-        {
-          label: "MathWorks • Power Electronics",
-          title: "Course Completion Certificate — Power Electronics Simulation Onramp",
-          issuer: "MathWorks Training Services",
-          meta: "100% Completed (1h 20m)",
-          issued: "20 Dec 2026",
-          src: "pictures/Certificates/powerelectronics_certificate.jpg"
-        }
-      ]
-    },
-    {
       period: "SEP 2026 — OCT 2026",
       role: "Electric Vehicle Design & Simulation Intern",
       company: "EduSkills Academy • AICTE (8 Weeks • Grade O)",
@@ -333,35 +309,83 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
-      period: "JUL 2026 — OCT 2026",
-      credentialType: "NPTEL ELITE CERTIFICATION",
-      role: "NPTEL Elite Certification — Introduction to Internet of Things",
-      company: "IIT Kharagpur • SWAYAM / MoE (12 Weeks • 4 Credits • 62% Elite)",
+      period: "2024 — 2028",
+      role: "B.Tech in Electrical & Electronics Engineering",
+      company: "Vishnu Institute of Technology • 7.81 / 10 CGPA (Current)",
       summary:
-        "Completed the 12-week proctored certification by IIT Kharagpur (MoE, Govt. of India) covering IoT architecture, sensors, communication protocols, and embedded connectivity — scoring 24.28/25 in online assignments and 62% consolidated (Elite) among 82,864 registered candidates.",
+        "Core coursework in Power Electronics, Electrical Machines, Power Systems, and Control Systems. Student Coordinator for ISTE Student Chapter & mBAJA 2026 Volunteer."
+    }
+  ],
+
+  certifications: [
+    {
+      id: "mathworks-power-electronics",
+      period: "DEC 2026",
+      badge: "100% COMPLETED",
+      credentialType: "MATHWORKS CERTIFICATION",
+      title: "Power Electronics Simulation Onramp",
+      issuer: "MathWorks Training Services",
+      summary:
+        "Completed 100% of the MathWorks self-paced Power Electronics Simulation Onramp (1 hr 20 min), focused on modeling switching power converters, PWM control, and Simscape Electrical simulation workflows.",
+      meta: "1h 20m • Issued 20 Dec 2026",
+      image: "pictures/Certificates/powerelectronics_certificate.jpg",
+      metrics: [
+        { value: "100%", label: "Course Completion" },
+        { value: "1h 20m", label: "Training Duration" },
+        { value: "Simscape", label: "Power Electronics" },
+        { value: "Dec 2026", label: "Issued 20 Dec 2026" }
+      ],
+      highlights: [
+        "Course Completion Certificate — Power Electronics Simulation Onramp (MathWorks Training Services).",
+        "Achieved 100% completion across self-paced Simscape Electrical converter modeling modules (20 Dec 2026)."
+      ],
+      tags: ["MathWorks", "Power Electronics", "Simscape Electrical", "DEC 2026"]
+    },
+    {
+      id: "nptel-iot-iitkgp",
+      period: "JUL — OCT 2026",
+      badge: "ELITE • 62%",
+      credentialType: "NPTEL ELITE CERTIFICATION",
+      title: "Introduction to Internet of Things",
+      issuer: "IIT Kharagpur • NPTEL / SWAYAM (MoE)",
+      summary:
+        "Completed the 12-week proctored certification by IIT Kharagpur (MoE, Govt. of India) covering IoT architecture, sensors, communication protocols, and embedded connectivity — scoring 24.28/25 in assignments among 82,864 candidates.",
+      meta: "Roll No: NPTEL26CS161S372000160 • 4 Credits",
+      image: "pictures/Internships/pavan_nptel_certificate.jpg",
       metrics: [
         { value: "62%", label: "Consolidated (Elite)" },
         { value: "24.28/25", label: "Online Assignments" },
         { value: "37.5/75", label: "Proctored Exam" },
         { value: "4 Credits", label: "12 Weeks • 82,864 Peers" }
       ],
-      certificates: [
-        {
-          label: "NPTEL Elite • IIT Kharagpur",
-          title: "NPTEL Online Certification — Introduction to Internet of Things (Elite)",
-          issuer: "IIT Kharagpur (SWAYAM / MoE)",
-          certId: "NPTEL26CS161S372000160",
-          issued: "Jul–Oct 2026",
-          src: "pictures/Internships/pavan_nptel_certificate.jpg"
-        }
-      ]
+      highlights: [
+        "NPTEL Online Certification (Elite) — Introduction to Internet of Things by IIT Kharagpur.",
+        "Roll No: NPTEL26CS161S372000160 • Jul–Oct 2026 (12 weeks, 4 recommended credits)."
+      ],
+      tags: ["IIT Kharagpur", "NPTEL Elite", "IoT Architecture", "4 Credits"]
     },
     {
-      period: "2024 — 2028",
-      role: "B.Tech in Electrical & Electronics Engineering",
-      company: "Vishnu Institute of Technology • 7.81 / 10 CGPA (Current)",
+      id: "isro-iirs-python-ml",
+      period: "FEB — MAR 2025",
+      badge: "GRADE A+ (>80%)",
+      credentialType: "ISRO / IIRS MERIT CERTIFICATE",
+      title: "Geodata Processing using Python & Machine Learning",
+      issuer: "ISRO • Indian Institute of Remote Sensing (IIRS), Dehradun",
       summary:
-        "Core coursework in Power Electronics, Electrical Machines, Power Systems, and Control Systems. Student Coordinator for ISTE Student Chapter & mBAJA 2026 Volunteer."
+        "Awarded Certificate of Merit by IIRS, ISRO (Department of Space, Govt. of India) for completing the online course (17–28 Feb 2025, 9 hrs) with an A+ online exam grade (>80%) and 100% attendance.",
+      meta: "Enrolment: 20251562698266 • Issued 24 Mar 2025",
+      image: "pictures/Certificates/ISRO  PYTHON COURSE COMPLETION.jpg",
+      metrics: [
+        { value: "Grade A+", label: "Online Exam (>80%)" },
+        { value: "100%", label: "Course Attendance" },
+        { value: "9 Hours", label: "17–28 Feb 2025" },
+        { value: "ISRO IIRS", label: "Issued 24 Mar 2025" }
+      ],
+      highlights: [
+        "Certificate of Merit — Geodata Processing using Python and Machine Learning (IIRS, ISRO, Dehradun).",
+        "Enrolment No: 20251562698266 • UID: d6712d43e88a0b9a074f9c6e551b68e • Online Exam Grade: A+ (>80%), Attendance: 100%."
+      ],
+      tags: ["ISRO / IIRS", "Python", "Machine Learning", "Grade A+"]
     }
   ],
 
